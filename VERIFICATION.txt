@@ -1,0 +1,21 @@
+Local Chromium · automated · 17 Dec 2026 Asia/Shanghai
+3 logic assertions passed. Demo steps exercised; 390px width overflow check passed.
+
+PASS    Math.round(rate(data[0]))===72
+
+PASS    Math.round(rate(data[1]))===78
+
+PASS    [0,1].every(i=>rate(data[0],i)>rate(data[1],i))
+
+Demo actions:
+1  : A school is comparing two tutoring programs. B wins by six percentage points in the pooled data.
+2  b: Choose the apparent winner. What hidden factor could reverse the decision?
+3  split: A actually leads within both groups. The programs enrolled very different mixes of students.
+4  share=0: Compare only returning students: A leads 90 to 80.
+5  share=100: Compare only beginners: A leads 70 to 60.
+6  share=50: At a common 50/50 mix, A still leads. Raw group proportions caused a reversal.
+7  transfer: Apply the same reasoning to bus routes. Rain now carries three quarters of the weight.
+8  tb: A wrong turn gets a hint instead of a score.
+9  ta: The worked comparison shows 71% against 69%. Standardizing the mix is not a causal experiment.
+
+No organizer account, remote server or public repository was accessed in these tests.
